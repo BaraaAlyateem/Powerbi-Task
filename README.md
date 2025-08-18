@@ -13,3 +13,9 @@ The task was part of my summer training program and focused on transforming raw 
 - Added filters, slicers, and dynamic visuals for user interaction.  
 - Applied **Data Analysis Expressions (DAX)** for custom calculations.  
 - Built professional visual reports suitable for business stakeholders.
+
+
+## Results  
+- Created a professional **Power BI dashboard** showcasing sales insights.  
+- Enabled interactive exploration through filters, slicers, and drill-down reports.  
+- Delivered actionable visualizations that help stakeholders track KPIs and trends.  
